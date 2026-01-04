@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website </title>
+    <style>
+        /* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    padding: 40px;
+}
+
+/* Container div */
+div {
+    max-width: 400px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Label styling */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input field */
+input[type="tel"] {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Focus effect */
+input[type="tel"]:focus {
+    border-color: #4CAF50;
+}
+
+/* Placeholder text */
+input::placeholder {
+    color: #999;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Book your travel to Kathmandu</h1>
+    <form action="">
+        <div>
+            <label for ="name">Name</label>
+            <input id="name" type ="text" placeholder="What's Your Name?">
+
+        </div>
+
+        <div>
+            <label for="age">Age</label>
+            <input id="ag" type="number" placeholder="Enter Your Age">
+
+        </div>
+
+        <div>
+            <label for="Phone">Phone Number</label>
+            <input id="Phone" type="phone" placeholder="Whats ur NUmber">
+
+        </div>
+
+        <div>
+            <label for="Email">Email Id</label>
+            <input id="Email" type="email" placeholder="Whats ur Email">
+            
+        </div>
+
+        <div>
+            <label for="add">Address</label>
+            <textarea name ="address" id ="add"></textarea>
+            
+        </div>
+
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</body>
+</html>
